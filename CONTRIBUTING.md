@@ -13,7 +13,8 @@ Before you open a pull request, run `npm run build`. It type-checks the project 
 
 ## Guidelines
 
-- Keep the app small: vanilla TypeScript, no UI framework, and few dependencies.
+- Keep the app small: TypeScript with lit-html templates and Tailwind CSS, no UI framework, and few dependencies.
+- Use Lucide icons through `icon()` in `src/ui.ts`, which calls Lucide's `createElement`.
 - Code has no comments. Use clear names instead.
 - UI text is in English.
 - Keep text contrast at 4.5:1 or higher and touch targets at 44 px or larger, and respect `prefers-reduced-motion`.
